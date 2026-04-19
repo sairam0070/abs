@@ -1,0 +1,134 @@
+body {
+font-family: "Segoe UI";
+margin: 0;
+}
+
+/* GLASS NAVBAR */
+.glass-nav {
+background: rgba(0,0,0,0.7);
+backdrop-filter: blur(10px);
+}
+
+/* HERO */
+.hero {
+height: 100vh;
+position: relative;
+background: url('https://images.unsplash.com/photo-1521791136064-7986c2920216') center/cover;
+display: flex;
+align-items: center;
+justify-content: center;
+color: white;
+text-align: center;
+}
+
+.hero2 {
+background: url('https://images.unsplash.com/photo-1554224155-6726b3ff858f') center/cover;
+}
+
+.overlay {
+position: absolute;
+width: 100%;
+height: 100%;
+background: rgba(0,0,0,0.6);
+}
+
+.hero-content {
+position: relative;
+z-index: 2;
+}
+
+/* SERVICE CARDS */
+.service-card {
+padding: 30px;
+border-radius: 15px;
+background: white;
+box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+transition: 0.3s;
+text-align: center;
+}
+
+.service-card:hover {
+transform: translateY(-10px);
+}
+
+.service-card i {
+font-size: 40px;
+margin-bottom: 15px;
+color: #0a2540;
+}
+
+/* COUNTERS */
+.counter {
+font-size: 40px;
+font-weight: bold;
+color: #0a2540;
+}
+
+/* FOOTER */
+.footer {
+background: #111;
+color: white;
+padding: 50px 0;
+}
+
+.footer a {
+color: white;
+text-decoration: none;
+}
+
+.social a {
+margin-right: 10px;
+font-size: 20px;
+}
+
+/* BACK TO TOP */
+#topBtn {
+position: fixed;
+bottom: 20px;
+right: 20px;
+display: none;
+background: black;
+color: white;
+border-radius: 50%;
+padding: 10px 15px;
+border: none;
+cursor: pointer;
+}
+/* PARTNER CARDS */
+.partner-card {
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.partner-card img {
+  width: 100%;
+  height: 60px;
+  object-fit: contain;
+}
+
+.partner-card:hover {
+  transform: scale(1.05);
+}
+
+/* GLASS SERVICE CARD */
+.glass-card {
+  padding: 25px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: #0a2540;
+}
+
+.glass-card ul {
+  padding-left: 20px;
+}
+
+/* FIX ALIGNMENT FOR STATS */
+#stats .col-md-3 {
+  margin-bottom: 20px;
+}
